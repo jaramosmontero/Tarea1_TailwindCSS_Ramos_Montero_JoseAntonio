@@ -1,0 +1,79 @@
+/* Ejercicio 12: Variables CSS */
+
+:root {
+    /* Define aquí tus variables */
+    /* Ej: --primary-color: #007bff; */
+
+    --secondary-color: #6c757d;
+    --accent-color: #28a745;
+    --bg-color: #ffffff;
+    --text-color: #212529;
+    --border-color: #dee2e6;
+    --header-bg: #f8f9fa;
+    --button-bg: var(--primary-color);
+    --button-text: #ffffff;
+
+}
+
+.card {
+    /* Usa las variables aquí */
+    /* border: 1px solid var(--border-color); */
+    border: 1px solid var(--border-color);
+    width: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: var(--bg-color);
+    /* Usa variable */
+    color: var(--text-color);
+    /* Usa variable */
+}
+
+.card-header {
+    padding: 1rem;
+    background-color: var(--header-bg);
+    /* Usa variable */
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 1rem;
+}
+
+.price {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    /* Usa variable */
+    margin-top: 1rem;
+}
+
+.card-footer {
+    padding: 1rem;
+    text-align: center;
+}
+
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: var(--button-bg);
+    /* Usa variable */
+    color: var(--button-bg);
+    /* Usa variable */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Modo Oscuro */
+.dark-mode {
+    /* Redefine las variables aquí para cambiar a colores oscuros */
+--primary-color: #0d6efd;
+    --accent-color: #20c997;
+    --bg-color: #212529;
+    --text-color: #f8f9fa;
+    --border-color: #495057;
+    --header-bg: #343a40;
+    --button-bg: var(--accent-color);
+    --button-text: #212529;
+}
+
+/* Nota: Para que el .dark-mode aplique a todo, deberías aplicarlo al body o un contenedor padre y asegurarte que las variables se hereden o estén definidas en el ámbito correcto */
